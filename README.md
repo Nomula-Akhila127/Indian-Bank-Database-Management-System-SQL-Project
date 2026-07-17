@@ -1,2 +1,2 @@
 # Indian-Bank-Database-Management-System-SQL-Project
-Comprehensive SQL Server Banking Database Project implementing database design, constraints, triggers, views, stored procedures, and advanced SQL queries based on real-world banking operations.
+Designed and developed a comprehensive banking database system using Microsoft SQL Server to manage customer accounts, transactions, branches, and banking operations. Implemented relational database concepts including tables, primary and foreign keys, constraints, views, triggers, stored procedures, and advanced SQL queries to ensure data integrity and efficient transaction processing.
